@@ -1,61 +1,9 @@
 ---
 name: inventory-warehouse
 description: Orchestrate inventory and warehouse operations — receive goods, issue stock, transfer between locations, manage picks/waves, track serials/RFID, run cycle counts, check reorder alerts, generate labels, and manage BOMs. Use when receiving shipments, issuing stock for sales, transferring between warehouses, picking orders, tracking serial numbers, counting inventory, or generating barcodes/labels.
-version: "1.0.0"
 license: Apache-2.0
 compatibility: Requires mcp-inventory server connected. Supports serial tracking, RFID, QR, barcode labels, BOM, wave picking.
-allowed-tools:
-  - item_upsert
-  - item_list
-  - location_create
-  - location_list
-  - space_utilization
-  - stock_receive
-  - stock_issue
-  - stock_transfer
-  - stock_adjust
-  - stock_check
-  - reorder_alerts
-  - movement_history
-  - stock_reserve
-  - stock_release
-  - bom_set
-  - bom_check
-  - pick_create
-  - pick_confirm
-  - pick_ship
-  - pick_list
-  - wave_create
-  - wave_release
-  - wave_complete
-  - wave_list
-  - putaway_rule_create
-  - putaway_suggest
-  - cycle_count_schedule
-  - cycle_count_complete
-  - serial_register
-  - serial_move
-  - serial_lookup
-  - serial_scan_location
-  - rfid_register
-  - rfid_bulk_read
-  - rfid_lookup
-  - qr_generate
-  - label_generate
-  - label_batch
-tags:
-  - business
-  - inventory
-  - warehouse
-  - wms
-  - picking
-  - rfid
-  - serial
-  - supply-chain
-references:
-  - references/tool-sequences.md
-  - references/cross-mcp-workflows.md
-  - references/examples.md
+allowed-tools: [item_upsert, item_list, location_create, location_list, space_utilization, stock_receive, stock_issue, stock_transfer, stock_adjust, stock_check, reorder_alerts, movement_history, stock_reserve, stock_release, bom_set, bom_check, pick_create, pick_confirm, pick_ship, pick_list, wave_create, wave_release, wave_complete, wave_list, putaway_rule_create, putaway_suggest, cycle_count_schedule, cycle_count_complete, serial_register, serial_move, serial_lookup, serial_scan_location, rfid_register, rfid_bulk_read, rfid_lookup, qr_generate, label_generate, label_batch]
 metadata:
   author: Zavora AI
   mcp-server: mcp-inventory
